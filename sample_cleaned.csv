@@ -1,0 +1,7 @@
+full_name,email_address,phone_number,city,signup_date,notes
+John Smith,john.smith@gmail.com,(555) 123-4567,New York,2023-01-15,
+Jane Doe,jane.doe@yahoo.com,(555) 234-5678,Los Angeles,2023-02-20,
+Bob Johnson,bob_j@hotmail.com,(555) 987-6543,Chicago,2023-03-03,VIP
+Maria Garcia,maria@company.io,(555) 111-2222,Houston,2023-04-10,
+Tom Wilson,tom.wilson@email.com,(555) 444-3333,Phoenix,2023-05-12,
+Alice Wong,alice.wong@mail.com,(555) 777-8888,San Diego,2023-06-01,
